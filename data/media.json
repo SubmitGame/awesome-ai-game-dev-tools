@@ -1113,5 +1113,10 @@
  "bilibili/GPT-SoVITS": {
   "screenshot": "screenshots/bilibili-gpt-sovits.jpg",
   "source": "https://github.com/user-attachments/assets/8c2a0e0a-7212-4b77-b5ef-2d192e09127f"
+ },
+ "ACE-Music/ACE-Step": {
+  "homepage_status": 404,
+  "screenshot": "screenshots/ace-music-ace-step.jpg",
+  "source": "https://raw.githubusercontent.com/ACE-Music/ACE-Step/main/assets/cpu_offload_performance.png"
  }
 }
