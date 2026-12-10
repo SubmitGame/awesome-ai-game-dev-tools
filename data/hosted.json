@@ -53,6 +53,12 @@
  },
  {
   "section": "gamegen",
+  "title": "Mable",
+  "url": "https://mable.gg",
+  "desc": "Make a game by describing it in Mable Studio (web or phone app), publish it to mable.gg and the Mable app where people can play it in the browser, and see who plays."
+ },
+ {
+  "section": "gamegen",
   "title": "Spawn",
   "url": "https://spawn.co",
   "desc": "Your place to make games with friends: describe anything and Savi, your AI game builder, makes it with you. Then play together instantly in your browser."
@@ -110,6 +116,12 @@
   "title": "Bezi",
   "url": "https://www.bezi.com",
   "desc": "The AI assistant built for Unity developers: debugging, code generation, shader creation and prototyping, working with your actual project."
+ },
+ {
+  "section": "agents",
+  "title": "Mable MCP",
+  "url": "https://mable.gg/mcp",
+  "desc": "MCP server (registry name gg.mable/mable) that lets Claude Code, Codex, Cursor and other AI tools publish a browser game to a mable.gg link, read play stats, and generate game assets such as sprite animations, sound and music."
  },
  {
   "section": "art",
